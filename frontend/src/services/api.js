@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Configure the base URL for the backend API
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'http://localhost:5001/api',
 });
 
 // Request interceptor to automatically attach JWT token
